@@ -45,10 +45,4 @@ Dữ liệu mẫu phục vụ demo. Backend tự tạo database SQLite ở `App_
 - Backend: `dotnet build backend/FootballLeagueTracker/FootballLeagueTracker.slnx`.
 - Frontend: chạy `npm.cmd run lint` và `npm.cmd run build` trong thư mục `frontend`.
 - Dùng `FootballLeagueTracker.http` trong Visual Studio để gửi các request đọc API và thử thêm giải.
-
-## Mô tả cho CV
-
-**Football League Tracker | ASP.NET Core, React, SQLite**
-
-- Phát triển ứng dụng quản lý giải bóng đá với REST API và giao diện React, hỗ trợ mùa giải, đăng ký đội, lịch thi đấu và nhập kết quả.
-- Tính bảng xếp hạng từ kết quả trận đấu bằng truy vấn SQL tổng hợp và LINQ để áp dụng các tiêu chí xếp hạng.
+  
