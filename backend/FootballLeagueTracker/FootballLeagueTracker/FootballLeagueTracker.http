@@ -1,0 +1,30 @@
+@base = http://localhost:5148
+
+GET {{base}}/api/health
+Accept: application/json
+
+###
+
+GET {{base}}/api/leagues?keyword=league
+Accept: application/json
+
+###
+
+GET {{base}}/api/leagues/1/seasons
+Accept: application/json
+
+###
+
+GET {{base}}/api/seasons/1/standings
+Accept: application/json
+
+###
+
+POST {{base}}/api/leagues
+Content-Type: application/json
+
+{
+  "name": "V.League 1"
+}
+
+###

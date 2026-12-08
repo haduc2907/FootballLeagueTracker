@@ -1,0 +1,16 @@
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+**/*.user
+**/App_Data/
+**/node_modules/
+**/dist/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+/FootballLeagueTracker.zip
+.env
+.env.*
+!.env.example
